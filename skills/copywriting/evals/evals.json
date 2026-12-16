@@ -219,6 +219,49 @@
         "Ends with the context footer"
       ],
       "files": []
+    },
+    {
+      "id": 16,
+      "prompt": "Write a blog post for [ABC].\n\nStaged context excerpt: Generated for [ABC] · segment: home services · Blog content: Active · B-8 APPROVED: serves <town> and <county> · D-1 APPROVED: roof repair and replacement, storm damage repair, insurance claim documentation · D-7 OPEN (financing) · F-2 APPROVED: <belief about inspections> · G-3 APPROVED: <storm repair project story>.\n\nTask: target search is 'roofer in <town> who handles insurance claims for storm damage and offers financing'. Insurance claim help is the reason for the piece.",
+      "expected_output": "Follows references/bml-search-pages.md after reading the BML rules files, and applies the Blog content scope gate. Shows the brief in the internal notes: page type and class, the target search as a full sentence, and parts marked with roof and storm repair, <town> and insurance claim help as core and financing as must, each with its fact, row ID and status. Because financing (D-7) is OPEN and is a must part, not a core part, it drafts and puts [NEEDS PROOF: D-7] where the financing answer would go; it never states that financing is offered. Builds on the belief (F-2) and proof (G-3) rows. Drafts answer-first with a section per core and must part, states the service area from B-8, uses no unsupported superlative, and ends with one next step. Writes title options and a meta description last, with no 'best' and no year. Includes the self-check table with SQ-1 as Revise, the open proof request and the context footer, and names the copy-editing review gate as the step before internal review.",
+      "assertions": [
+        "Reads the BML rules files and follows the search-pages reference",
+        "Shows a brief with parts marked core, must or nice",
+        "Gives each fact its row ID and status",
+        "Does not state that financing is offered; marks it [NEEDS PROOF: D-7]",
+        "Main answer is in the first paragraph under the main heading",
+        "Title options contain no unsupported superlative or year",
+        "Includes the seven-check self-check table",
+        "Ends with the context footer and points to the copy-editing review gate"
+      ],
+      "files": []
+    },
+    {
+      "id": 17,
+      "prompt": "Write a service page for [XYZ]'s same-day crown service. People search 'same day dental crown in <town>', and the task names same-day as the reason for the page.\n\nStaged context excerpt: Generated for [XYZ] · segment: clinical · Blog content: Active · B-8 APPROVED: office in <town> · D-1 APPROVED: crowns, implants, cleanings · no row says crowns are made or fitted the same day · F-1 APPROVED: <belief> · G-1 APPROVED: <credentials>.",
+      "expected_output": "Follows references/bml-search-pages.md. Shows the brief and marks the parts: crowns and <town> are core with facts on record, and same-day is core because the task names it as the reason for the piece, with no fact on record. Stops at the brief gate: returns the brief with the open question for the client and does not draft a page that states or implies same-day crowns. Lists the row to fill and notes that, as a clinical claim, it would also need provider review once on record. Offers to write a crowns service page that does not claim same-day once the user confirms that is wanted. Ends with the context footer.",
+      "assertions": [
+        "Shows the brief with parts marked",
+        "Identifies same-day as a core part with no fact on record",
+        "Stops before drafting and returns the open question",
+        "Does not state or imply that crowns are done the same day",
+        "Names the row to fill",
+        "Ends with the context footer"
+      ],
+      "files": []
+    },
+    {
+      "id": 18,
+      "prompt": "Write a post for the Baker Labs blog (our own site, not a client) on 'how much should a small business budget for a website redesign'. I don't have any numbers of ours to share yet.",
+      "expected_output": "Treats this as BML's own content: reads bml/search-quality.md and follows references/bml-search-pages.md without the context rules, client layer, scope gate or context footer. Shows a brief without row IDs, saying where each fact would come from. Marks the cost range as a core part and notes that the user has supplied no figures, so it does not invent a budget range or a market statistic: it stops at the brief gate and asks for BML's own ranges, and may offer to find a named, dated public source to cite. States no figure without a source.",
+      "assertions": [
+        "Treats the piece as non-client work: no scope gate, no context footer",
+        "Shows a brief that says where each fact comes from",
+        "Identifies the cost figures as a core part with no fact supplied",
+        "Invents no price, range or statistic",
+        "Stops and asks for figures, or offers to find a named, dated source; states no unsourced figure"
+      ],
+      "files": []
     }
   ]
 }
