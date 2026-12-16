@@ -6,7 +6,7 @@ Current versions of all skills. Agents can compare against local versions to che
 |-------|---------|--------------|
 | ab-testing | 2.0.2-bml.1 | 2026-10-21 |
 | ad-creative | 2.12.1-bml.1 | 2026-10-21 |
-| ai-seo | 2.10.1-bml.1 | 2026-10-21 |
+| ai-seo | 2.10.1-bml.2 | 2026-12-16 |
 | analytics | 2.2.1-bml.1 | 2026-10-21 |
 | aso | 2.0.2 | 2026-10-08 |
 | attribution | 1.1.6-bml.1 | 2026-10-21 |
@@ -18,8 +18,8 @@ Current versions of all skills. Agents can compare against local versions to che
 | competitors | 2.3.0-bml.1 | 2026-10-21 |
 | content-strategy | 2.1.4-bml.1 | 2026-10-21 |
 | conversion-tracking | 1.0.0-bml.1 | 2026-10-21 |
-| copy-editing | 2.2.0-bml.1 | 2026-10-21 |
-| copywriting | 2.3.1-bml.1 | 2026-10-21 |
+| copy-editing | 2.2.0-bml.2 | 2026-12-16 |
+| copywriting | 2.3.1-bml.2 | 2026-12-16 |
 | cro | 2.0.3-bml.1 | 2026-10-21 |
 | customer-research | 2.0.4-bml.1 | 2026-10-21 |
 | directory-submissions | 2.1.2-bml.1 | 2026-10-21 |
@@ -58,6 +58,16 @@ Current versions of all skills. Agents can compare against local versions to che
 | video | 2.2.1-bml.1 | 2026-10-21 |
 
 ## Recent Changes
+
+### 2.13.0-bml.8 (2026-12-16) — Baker Labs fork: Search quality and the review gate
+
+Rules for pages meant to rank, written after Google's 10 December 2026 Search Quality Rater Guidelines, and a review gate that runs between a finished draft and internal review. All new text sits in BML-owned files or inside existing BML blocks; no upstream text changes apart from two `description` lines.
+
+- **New shared file** `bml/search-quality.md`: the date rule (a date changes only with a substantive change), page classes (Living, Dated, Archive), which claims need a source, query parts marked core, must or nice for multi-part searches, the Business Profile and site page as a pair, title and description rules, and seven checks (SQ-1 to SQ-7) with Block, Revise and Pass definitions, a verdict order and a row map. `context-rules.md` and each skill's own BML reference win where they differ. Tied to one guideline version so one file changes when Google revises it.
+- **copy-editing** (2.2.0-bml.1 → 2.2.0-bml.2): new `references/bml-review-gate.md`. For a page meant to rank that is headed to `internal review`, the gate sets up the target search and its parts, reads the draft against the seven checks, edits in mode B within an editor's authority, scores the edited draft, and returns a one-screen report with a verdict, Blocks, proof requests, changes and what is left for the reviewer. A draft that needs a rebuild is sent to copywriting, not rebuilt. `bml-copy-editing.md` §11 now classes the page first, ties dates to substantive changes and adds query parts to the gap grid; §13 separates a review schedule from re-dating; new §15 points to the shared rules and the gate. The BML context block and the description name the gate. Evals 15–17.
+- **copywriting** (2.3.1-bml.1 → 2.3.1-bml.2): new `references/bml-search-pages.md` for new blog posts, service pages and location pages: a query-parts brief before the draft with a stop when a core part has no fact on record, answer-first drafting, title rules, and a seven-check self-check in the internal notes before the copy-editing gate. `bml-copywriting.md` gains §9 and the `pages` block points to it. The description adds blog posts. Evals 16–18.
+- **ai-seo** (2.10.1-bml.1 → 2.10.1-bml.2): `bml-ai-seo.md` gains §12. It replaces the upstream freshness advice (a prominent "Last updated" date, current-year references, monthly updates, the six-month check) with accuracy and honest dates, adds condition prompts to the panel and a query-parts check on each priority page, reports the profile pair per location, and extends the handoff brief with the target search, page class and date recommendation. SKILL.md is unchanged apart from the version. Evals 17–18.
+- `scripts/claude-web-descriptions.json`: hashes and short descriptions renewed for copy-editing and copywriting.
 
 ### 2.13.0-bml.7 (2026-10-21) — Baker Labs fork: Measurement section
 

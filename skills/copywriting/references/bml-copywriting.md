@@ -12,6 +12,7 @@ Load this when the copy is for a Baker Labs (BML) client. `../../../bml/context-
 6. Local page types
 7. Examples in this skill not to copy
 8. Output, footer and approvals
+9. Pages meant to rank
 
 ## 1. Inputs and existing copy
 
@@ -126,3 +127,7 @@ These illustrate technique only. Never reuse their figures, claims or phrasing i
 - **ClickUp:** name the `website` task this belongs to and suggest the next status (`internal review`). Don't change it yourself. A new task (record-type tag `website`) is drafted and created only after the user approves.
 - **Approvals:** name the client approver (J-1). Clinical claims list the provider who must review. Nothing is published to the client's site (Wix or other CMS) or Google Business Profile by this skill; implementation is a separate approved task. Never call write actions on connectors.
 - **Feedback later:** client edits to the copy follow context-rules §8 (one `context` task per meaningful change). Never edit rows, page 13 or the staged file.
+
+## 9. Pages meant to rank
+
+A new blog post or article, service page, location page or resource page starts from the search it answers. Follow [bml-search-pages.md](bml-search-pages.md): a query-parts brief before the draft (with a stop when a core part has no fact on record), answer-first drafting, title and description rules, and a self-check on the seven checks in `../../../bml/search-quality.md`. Everything in §1 to §8 above still applies. The finished draft goes to **copy-editing**'s review gate before internal review.
