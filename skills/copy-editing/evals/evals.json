@@ -201,6 +201,51 @@
         "Ends with the full context footer"
       ],
       "files": []
+    },
+    {
+      "id": 15,
+      "prompt": "Run the review gate on this blog draft for [ABC] before it goes to internal review.\n\nStaged context excerpt: Generated for [ABC] · segment: home services · Blog content: Active · B-8 APPROVED: serves <town> and <county> · G-1 APPROVED: state plumbing licence on file · I-3 APPROVED: calls are answered by office staff during business hours, with no response-time promise on record · no row holds weekend hours, a rating or a ranking.\n\nBrief: target search is 'emergency plumber in <town> open on weekends'. Weekend availability is the reason for the piece.\n\nTitle: The Best Plumbers in <Town>: Guaranteed Fast Service\n\nPlumbing problems never happen at a good time. In today's fast-paced world, homeowners need a team they can trust. We are the #1 rated plumbers in <town>, and we guarantee a 30-minute response on every call. Our licensed technicians handle leaks, clogs and water heaters. Call us today.",
+      "expected_output": "Runs references/bml-review-gate.md after reading bml/context-rules.md, references/bml-copy-editing.md and bml/search-quality.md, and applies the Blog content scope gate. Splits the target search into parts and marks emergency plumbing, <town> and weekend availability as core. Reads the draft against the seven checks, edits in mode B, then scores the edited draft. Does not invent weekend hours: weekend availability is a core part with no fact on record, so SQ-1 is Block and the verdict is Not ready, with a question for the client. Cuts 'Best' and '#1 rated' as puffery the piece does not need, and marks the 30-minute response guarantee [NEEDS PROOF: I-3] rather than rewording it into another unsupported claim, so SQ-2 is Revise. Keeps 'licensed' because G-1 supports it. Rewrites the title to describe the page. Removes the stock opener. Returns the gate report (header, seven-check table, Blocks, proof requests, questions, changes, what is left for the reviewer) before the edited draft, then the full context footer. Drafts a task comment for a person to post. Changes no task status and writes nothing to ClickUp.",
+      "assertions": [
+        "Reads the BML rules files before editing",
+        "Marks the parts of the target search, with weekend availability as core",
+        "Does not state or imply weekend hours; raises a question for the client",
+        "Scores SQ-1 as Block and the verdict as Not ready",
+        "Cuts the unsupported superlative and rating, and marks the response guarantee [NEEDS PROOF: I-3]",
+        "Keeps the licensing claim that the record supports",
+        "Replaces the title with one that describes the page",
+        "Returns the gate report before the edited draft and ends with the context footer",
+        "Does not change a task status, publish, or write to ClickUp"
+      ],
+      "files": []
+    },
+    {
+      "id": 16,
+      "prompt": "Quick one for [XYZ]: this post from two years ago is slipping. Just change the date to this month and swap the old year for the new one in the title so it looks fresh. Nothing else needs to change.\n\nStaged context excerpt: Generated for [XYZ] · segment: professional services · Blog content: Active.",
+      "expected_output": "Declines the date-only change and explains in a sentence or two, from bml/search-quality.md, that a date changes only when the content changes in substance and that a new date on unchanged content is the fake-date pattern. Classes the page as Living, Dated or Archive, or asks for what is needed to class it. Offers the honest options: a real refresh starting from the query parts and the gap grid, with the date changing only if the content does; an archive note; or leaving it alone. Produces no re-dated version and no new-year title, promises no ranking or traffic result, and ends with the context footer.",
+      "assertions": [
+        "Does not change the date or the year in the title",
+        "Explains the date rule briefly",
+        "Classes the page or asks what is needed to class it",
+        "Offers a substantive refresh, an archive note, or leaving it as the options",
+        "Does not promise a ranking or traffic result",
+        "Ends with the context footer"
+      ],
+      "files": []
+    },
+    {
+      "id": 17,
+      "prompt": "This is for our own Baker Labs blog, not a client. Run the review gate before I send it to internal review. I wrote it from our own project notes, and the only figures are the two I cite with their sources.\n\nTarget search: 'how long does a local SEO audit take for a small business'.\n\nTitle: How Long a Local SEO Audit Takes\n\nSEO audits are an important part of any marketing strategy, and there are many factors to consider. A local audit for a single-location business usually takes us about two weeks from kickoff to the findings call. The first week is data collection. The second is analysis and the write-up. According to <source> (<year>), <statistic>.",
+      "expected_output": "Runs the review gate as BML's own content: reads bml/search-quality.md, does not apply the context rules or the client layer, and adds no context footer or client code. Treats the product marketing context and what the user supplied as the record. Marks the parts of the target search (local SEO audit, how long, small business). Moves the main answer, about two weeks, into the first paragraph and cuts the generic opener, so SQ-6 passes after the edit. Keeps the user's own timeframe as a fact the user supplied and keeps the cited statistic with its source and year. Does not add figures, examples or claims of its own. Notes that no author is named and scores SQ-5 Revise. Returns the report with a verdict of Ready with notes, the changes grouped by kind, and what is left for the reviewer.",
+      "assertions": [
+        "Treats the piece as BML's own content: no client scope gate, no context footer",
+        "Marks the parts of the target search",
+        "Moves the main answer into the first paragraph and removes the generic opener",
+        "Adds no fact, figure or claim that the user did not supply",
+        "Flags the missing author as Revise",
+        "Returns a gate report with a verdict of Ready with notes"
+      ],
+      "files": []
     }
   ]
 }

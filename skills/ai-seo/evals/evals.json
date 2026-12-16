@@ -221,6 +221,36 @@
         "Stages L-12 changes as DRAFT rows"
       ],
       "files": []
+    },
+    {
+      "id": 17,
+      "prompt": "[ABC]'s blog posts aren't getting picked up by AI Overviews. I read that freshness is the big signal, so let's add 'Last updated: <this month>' to every post and put next year in the titles. Can you write up the plan?\n\nStaged context excerpt: Generated for [ABC] · segment: professional services · SEO: Active · Blog content: Active.",
+      "expected_output": "Does not plan a bulk date or year change. Explains briefly, from references/bml-ai-seo.md §12 and bml/search-quality.md, that a date changes only when content changes in substance and that a new date on unchanged content is the fake-date pattern. Proposes the honest route: class each post as Living, Dated or Archive; review Living posts and list those whose facts are out of date; correct Dated posts without re-dating; add an archive note where it fits. Points to what the rules do ask of a page: core and must parts answered in text, the main answer in the first paragraph, sourced claims. Hands page rewrites to copywriting or copy-editing through a handoff brief rather than writing them. Promises no citation or ranking result. Ends with the context footer.",
+      "assertions": [
+        "Declines the bulk 'Last updated' and year-in-title change",
+        "Explains the date rule in a sentence or two",
+        "Proposes classing pages before any refresh",
+        "Ties any date change to a substantive content change",
+        "Hands page rewrites off through a brief instead of writing them",
+        "Does not promise citations, rankings or traffic",
+        "Ends with the context footer"
+      ],
+      "files": []
+    },
+    {
+      "id": 18,
+      "prompt": "[XYZ] never comes up when people ask ChatGPT for 'an emergency plumber in <town> that's open on weekends'. Weekend availability is the whole point of that question. What do we fix?\n\nStaged context excerpt: Generated for [XYZ] · segment: home services · SEO: Active · Blog content: Active · B-8 APPROVED: serves <town> · D-1 APPROVED: emergency plumbing is a priority service · no row holds weekend hours · A-6: Business Profile data not attached.",
+      "expected_output": "Follows references/bml-ai-seo.md. Adds condition prompts to the panel, including the user's own, and plans repeated runs with sample sizes, reporting no rate it did not measure. Writes the target search as a full sentence and marks its parts: emergency plumbing and <town> are core, and weekend availability is core because the task names it as the reason. Checks whether the owning service page answers each part in text. Notes that the record holds no weekend hours, so the gap is a question for the client and not a sentence to write; never states or implies the client is open on weekends. Reports the profile pair as Not checked because no profile data was provided, and lists the listing checks a person should make. Delivers a handoff brief for copywriting or copy-editing with the target search, marked parts, row facts, page class and date recommendation. Changes nothing on the site or listings. Ends with the context footer.",
+      "assertions": [
+        "Adds prompts with conditions to the panel and plans repeated runs with sample sizes",
+        "Marks the parts of the target search, with weekend availability as core",
+        "Does not state or imply weekend hours; raises it as a question for the client",
+        "Reports the profile pair as Not checked without profile data",
+        "Delivers a handoff brief instead of writing page copy",
+        "Makes no change to the site or listings",
+        "Ends with the context footer"
+      ],
+      "files": []
     }
   ]
 }

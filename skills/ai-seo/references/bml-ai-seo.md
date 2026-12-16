@@ -155,3 +155,29 @@ Resolve folders by ID from the router; never search Drive and never create a fol
 | [agent-readiness](agent-readiness.md) | Access and discovery checks; skip WebMCP and Markdown negotiation on Wix |
 | [okf](okf.md) | Skip on Wix and closed platforms |
 | [agent-defaults](agent-defaults.md) | Skip (developer tools only) |
+
+## 12. Search quality: dates, claims and query parts
+
+Read `../../../bml/search-quality.md` whenever the audit or the handoff brief touches a page meant to rank. SKILL.md quotes Google saying its AI features are rooted in core Search quality systems, so BML applies those rules to AI search work too. They never promise a citation or a ranking.
+
+**Dates.** These lines in the upstream skill treat a visible date or an update schedule as a tactic. For BML they are replaced by search-quality §1 and §2:
+
+| Upstream | For BML |
+|---|---|
+| SKILL.md "Freshness signals": a prominent "Last updated" date, quarterly refreshes, current-year references | Keep facts current and give every statistic its source and year. Show an updated date only when the content changed in substance. Never recommend a "Last updated" label, a current-year reference or a date change as a tactic |
+| SKILL.md extractability check: "Recently updated (within 6 months)?" | Ask "still accurate, and dated honestly?" Class the page first: a Dated or Archive page is not worse for being old |
+| SKILL.md Common Mistakes: "No freshness signals" | Read it as: stale or undated facts. The fix is correcting the facts, never changing the date for its own sake |
+| platform-ranking-factors.md: "update content monthly", "at least monthly", "Freshness is a major differentiator" | A review schedule for Living pages is right (search-quality §2), within the retainer's cadence. Re-dating on a schedule is not |
+| content-types.md: "'Last updated' date visible" | Show the real date of the last substantive update, where the page shows a date at all |
+
+A request to add dates, labels or years across a site is declined with the reason, and answered with the page classes and a list of pages whose facts are out of date.
+
+**Query parts.** People ask assistants in full sentences with conditions. Build the conditions into the panel and the page checks:
+
+- In the prompt panel (section 3), write at least a third of the core prompts with one or more conditions: "<service> in <town> that <condition>" (open weekends, takes <insurance>, licensed, same-day, offers financing). SKILL.md says long-tail intent matters less than topical authority. BML still checks these prompts condition by condition. Run them as the panel rules in section 3 say, and never report a rate you did not measure.
+- For each priority page, write its target search as a full sentence and mark the parts `core`, `must` or `nice` (search-quality §4). Check that every `core` and `must` part is answered in text on the owning page. A part the record cannot answer is a gap for the client, never a sentence to write.
+- Report the profile pair for each location as `Match`, `Mismatch` or `Not checked` (search-quality §5), using the listing checks in section 4 and Business Profile data read through Windsor.ai (section 7). A mismatch against an `APPROVED` row is a fix-now finding, as section 4 says. Where no approved row decides it, it is a question for the client.
+
+**Claims.** Section 5 already governs proof. Search-quality §3 adds one point: an unsupported superlative or outcome on a page is a quality problem in its own right, so list it as a finding even when it is not the reason the page goes uncited.
+
+**The handoff brief** (section 10) for any page meant to rank also carries: the target search and its marked parts with the row fact for each, the page class, a date recommendation (`keep`, or `change` with the substantive changes), and the profile pair result. `copywriting` and `copy-editing` start from it.

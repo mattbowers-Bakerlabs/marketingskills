@@ -60,12 +60,12 @@
     "description": "Set up, audit, and fix conversion tracking from forms, bookings, and checkouts to Google Ads, Meta, GA4, LinkedIn, TikTok, and Microsoft Ads."
   },
   "copy-editing": {
-    "source_description_sha256": "3d2e37bce6de1230991064d501775040a9fb1e5245f6fb01470ad162a6d7a39e",
-    "description": "Review, polish, tighten, or refresh existing marketing copy; remove awkward wording, stale content, and AI writing patterns. One-line fixes get a point edit."
+    "source_description_sha256": "ae6ddc90df2dd3587e546f5b845cc6e80958d3864063ce285c7057c0f853f1c9",
+    "description": "Review, polish, tighten, or refresh existing marketing copy; remove awkward wording, stale content, and AI writing patterns. One-line fixes get a point edit. Runs BML's review gate."
   },
   "copywriting": {
-    "source_description_sha256": "9a9074bbdc5b1572b884398b815e9160fd120360229a15d6f995d890c01f11e6",
-    "description": "Write or rewrite website marketing copy: homepages, landing pages, product pages, headlines, CTAs, and value propositions. Diagnoses the draft first and makes only supportable claims."
+    "source_description_sha256": "fcf80b95d1522d4894dbf6a9dcc99255a249a4a711352b79080806bbd05c16c2",
+    "description": "Write or rewrite website marketing copy: homepages, landing pages, product pages, blog posts, headlines, CTAs, and value propositions. Diagnoses the draft first and makes only supportable claims."
   },
   "cro": {
     "source_description_sha256": "3e28de53a48fe9dbacc1437567c19ce5185b5f175e7b0141eb2117c83f4366e2",

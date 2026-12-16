@@ -90,6 +90,15 @@ When the client has edited, rejected or commented on BML's copy (or the user pas
 
 ## 11. Content refresh (with `content-refresh.md`)
 
+For a page meant to rank, read `../../../bml/search-quality.md` first. It overrides `content-refresh.md` on these four points:
+
+- **Class the page before anything else** as Living, Dated or Archive, and follow search-quality §2 for what each class gets. Labelling a page, or leaving it alone, is a valid outcome of a refresh review.
+- **Dates follow search-quality §1.** Checklist steps 1 and 4 and "Show the update" in `content-refresh.md` are read through it: update the facts first, and a date or year changes only as that section allows. "Current-year data" in the example grid means current facts, never a current year in a title.
+- **Add query parts to the gap grid** (search-quality §4). Before comparing subtopics, write the target search as a full sentence, split it into parts, and add one row per `core` and `must` part. A part the page does not answer outranks any subtopic gap.
+- **Titles describe the page** (search-quality §6). Every title option must be true of the refreshed page, with no superlative, number or year the record does not support.
+
+A refresh of a page meant to rank finishes with the review gate ([bml-review-gate.md](bml-review-gate.md)), whose report carries the date recommendation.
+
 - **Freshness and proof passes:** client stats, results, prices and testimonials are updated only from rows. An outdated client figure with no newer row → `[NEEDS PROOF: <row>]`; never estimate or pull a "current" number from the web. Market statistics come only from L rows or a public source with name and date, and never imply the client's own results.
 - **Accuracy pass:** check services (page 08), service area (B-8, L-1), NAP, hours, providers and licenses against rows, not the live page. List mismatches as fix-now findings for the account lead. Never "correct" a row from the page.
 - **Gap analysis tools:** Semrush is the only SEO data tool (organic research / keyword overview for the query, SERP features and organic competitors). Local competitors from L-4 (map pack + organic). The page's own queries from Search Console via Windsor.ai. Any other tool only if the client uses it.
@@ -108,8 +117,16 @@ When the client has edited, rejected or commented on BML's copy (or the user pas
 
 ## 13. Recurring refreshes
 
-Map cadence to local-service page types: service pages, location pages, blog posts, FAQ (not pricing/product pages). A refresh cadence is a scheduled task (or the `marketing-loops` content-refresh loop) proposed to the user, never an in-session loop.
+Map cadence to local-service page types: service pages, location pages, blog posts, FAQ (not pricing/product pages). A refresh cadence is a scheduled task (or the `marketing-loops` content-refresh loop) proposed to the user, never an in-session loop. The cadence is a review schedule for Living pages. It is never a schedule for changing dates: a review that changes nothing of substance leaves the date alone (§11).
 
 ## 14. Footer
 
 End every client deliverable and agency artifact with the full context-rules §9 footer, including point edits (mode C). There is no short form.
+
+## 15. Pages meant to rank: search quality and the review gate
+
+For a blog post or article, a service page, a location page, or a resource, guide or FAQ page, `../../../bml/search-quality.md` applies on top of this file: its date rule, page classes, claim rules, query parts, title rules and seven checks. This file still wins on scope, modes, voice, output and approvals. New copy from `copywriting`, an author's own draft and a refresh all pass through the same gate before internal review.
+
+- **A finished draft headed to `internal review`** gets the review gate in [bml-review-gate.md](bml-review-gate.md). It edits within mode B, scores the edited draft on the seven checks, and returns a one-screen report for the reviewer.
+- **Any other edit** to such a page (a restore, a point edit, a refresh in progress) follows the claims and title rules there without the full gate report. Mention a Block-level problem in one line; do not fix it unasked.
+- **Expert panel:** optional, as upstream. It does not replace the gate.
